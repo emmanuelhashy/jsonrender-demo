@@ -1,5 +1,5 @@
 {
-  "name": "jsonrenderer-demo",
+  "name": "jsonrender-demo",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -9,9 +9,15 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@ai-sdk/google": "^3.0.29",
+    "@ai-sdk/react": "^3.0.87",
+    "@json-render/core": "^0.6.0",
+    "@json-render/react": "^0.6.0",
+    "ai": "^6.0.85",
     "next": "16.1.6",
     "react": "19.2.3",
-    "react-dom": "19.2.3"
+    "react-dom": "19.2.3",
+    "zod": "^4.3.6"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
